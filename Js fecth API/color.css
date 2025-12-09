@@ -1,0 +1,21 @@
+button{
+    padding: 10px;
+    background-color: #4CAF50;
+    margin: 10px;
+    position: fixed;
+    left: 10px;
+    top: 10px;
+    color: white;
+    border: none;
+    outline: none;
+}
+#box{
+    width: 90%;
+    border  : 2px solid black;
+    margin: 100px;
+}
+img{
+    width: 200px;
+    margin: 20px;
+    border-radius: 3px;
+}
